@@ -16,7 +16,7 @@ I'm a CodeGym Java Web Backend graduate with hands-on experience building Java a
 
 ## Featured projects
 
-### [Magellan — Discord Community Management System](https://github.com/heartless1112/Magellan-Bot)
+### [Magellan — Discord Community Management System](https://github.com/heartless1112/Magellan-Portfolio)
 **JavaScript · Node.js · Discord.js · MongoDB**
 
 A modular Discord bot with service booking, virtual economy, inventory, moderation, and server administration. Built with dynamic command loading and asynchronous event handlers; previously deployed across approximately three Discord servers.
@@ -33,3 +33,4 @@ Collaborated in a five-member team on a medical supplies management application.
 ## Career interests
 
 Open to entry-level software engineering and junior backend development opportunities, with a focus on Java and Node.js.
+
