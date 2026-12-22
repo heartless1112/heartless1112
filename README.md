@@ -1,7 +1,7 @@
-# Hi, I'm Le Anh Quan
+# Hi, I'm Anh Quan Le
 
 **Entry-Level Software Engineer | Backend Developer**  
-Fort Worth, Texas, USA
+Fort Worth, Texas, USA · [LinkedIn](https://www.linkedin.com/in/anh-quan-le-540a52457/)
 
 I'm a CodeGym Java Web Backend graduate with hands-on experience building Java and Node.js applications. I enjoy developing practical backend solutions, designing data models, and turning business requirements into working software. My background includes two years of restaurant management, leading a six-person team.
 
@@ -28,9 +28,10 @@ Collaborated in a five-member team on a medical supplies management application.
 
 ## Education & professional training
 
-**CodeGym Vietnam** — Java Web Backend Course, Certificate of Completion (September 2025)
+- **Java Web Backend Course** — CodeGym Vietnam, Certificate of Completion (September 2025)
+- **SCX - Scrum Essence** — CodeGym Vietnam, Certificate of Completion (July 2025)
 
 ## Career interests
 
-Open to entry-level software engineering and junior backend development opportunities, with a focus on Java and Node.js.
+I'm looking for an entry-level software engineering or junior backend role focused on Java or Node.js. I'm open to international teams that support remote work from Vietnam.
 
