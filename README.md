@@ -21,10 +21,10 @@ I'm a CodeGym Java Web Backend graduate with hands-on experience building Java a
 
 A modular Discord bot with service booking, virtual economy, inventory, moderation, and server administration. Built with dynamic command loading and asynchronous event handlers; previously deployed across approximately three Discord servers.
 
-### Medical Supplies Management System — CodeGym team project
+### [Medical Supplies Management System — CodeGym team project](https://github.com/heartless1112/Medical-Supplies-Case-Study)
 **Java 17 · Spring Boot · Spring Data JPA · MySQL · Thymeleaf · Cloudinary**
 
-Collaborated in a five-member team on a medical supplies management application. My contributions included financial, inventory, and customer analytics reports, profile updates, password changes, and Cloudinary avatar uploads.
+Collaborated in a five-member team on a medical supplies management application. My contributions included financial, inventory, and customer analytics reports, profile updates, password changes, and Cloudinary avatar uploads. The team application also includes VNPay payment integration.
 
 ## Education & professional training
 
