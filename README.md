@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Le Anh Quan
 
-<!--
-**heartless1112/heartless1112** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Entry-Level Software Engineer | Backend Developer**  
+Fort Worth, Texas, USA
 
-Here are some ideas to get you started:
+I'm a CodeGym Java Web Backend graduate with hands-on experience building Java and Node.js applications. I enjoy developing practical backend solutions, designing data models, and turning business requirements into working software. My background includes two years of restaurant management, leading a six-person team.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical skills
+
+| Area | Technologies |
+| --- | --- |
+| Languages | Java, JavaScript |
+| Backend | Spring Boot, Spring MVC, Spring Security, Node.js, Discord.js |
+| Databases | MySQL, MongoDB, Spring Data JPA, Mongoose |
+| Web & tools | Thymeleaf, Git, GitHub, Gradle, npm |
+
+## Featured projects
+
+### [Magellan — Discord Community Management System](https://github.com/heartless1112/Magellan-Bot)
+**JavaScript · Node.js · Discord.js · MongoDB**
+
+A modular Discord bot with service booking, virtual economy, inventory, moderation, and server administration. Built with dynamic command loading and asynchronous event handlers; previously deployed across approximately three Discord servers.
+
+### Medical Supplies Management System — CodeGym team project
+**Java 17 · Spring Boot · Spring Data JPA · MySQL · Thymeleaf · Cloudinary**
+
+Collaborated in a five-member team on a medical supplies management application. My contributions included financial, inventory, and customer analytics reports, profile updates, password changes, and Cloudinary avatar uploads.
+
+## Education & professional training
+
+**CodeGym Vietnam** — Java Web Backend Course, Certificate of Completion (September 2025)
+
+## Career interests
+
+Open to entry-level software engineering and junior backend development opportunities, with a focus on Java and Node.js.
